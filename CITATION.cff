@@ -1,0 +1,18 @@
+﻿cff-version: 1.2.0
+message: "Si utilizas este proyecto, modelos o scripts, por favor cítalo usando estos metadatos."
+title: "Implementación del Sensor GlyD-QSense: Termometría Cuántica Orgánica y Consorcio Multiescala"
+version: "0.1.0"
+date-released: "2026-12-19"
+type: software
+authors:
+  - family-names: "López Paz"
+    given-names: "Lázaro"
+    affiliation: "Investigador Independiente — El Prat de Llobregat, Barcelona, España"
+  - alias: "Inteligencia Artificial (Colaborador Computacional)"
+license: "MIT"
+keywords:
+  - glyd-qsense
+  - quantum-thermometry
+  - deuterated-gamma-glycine
+  - 1d-cnn
+  - multiscale-modeling
