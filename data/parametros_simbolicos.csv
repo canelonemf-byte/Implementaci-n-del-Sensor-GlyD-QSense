@@ -1,0 +1,14 @@
+variable,simbolo_latex,unidad_si_o_adim,estado_evidencia,valor_o_rango_simbolico,notas
+concentracion_especie,c_i,mol*m^-3,MODELO,simbolico,Concentracion molar de especie quimica i
+difusividad,D_i,m^2*s^-1,MODELO,simbolico,Coeficiente de difusion efectiva
+constante_cinetica,k_r,s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Depende de orden de reaccion y temperatura local
+temperatura_local,T_loc,K,NO_CONFIRMADO,NO_CONFIRMADO,Temperatura en la interfaz nanoestructurada
+campo_electrico_local,E_loc,V*m^-1,MODELO,simbolico,Campo confinado en metamaterial
+permitividad_compleja,\varepsilon(\omega),1,MODELO,simbolico,Permitividad relativa compleja dependiente de frecuencia
+senal_logaritmica,S_log,1,MODELO,simbolico,Salida normalizada en escala log10
+concentracion_analito,c_a,mol*m^-3,NO_CONFIRMADO,NO_CONFIRMADO,Concentracion objetivo en biosensor
+limite_deteccion,LOD,mol*m^-3,NO_CONFIRMADO,NO_CONFIRMADO,Pendiente de calibracion experimental
+tiempo_decoherencia,T_2,s,NO_CONFIRMADO,NO_CONFIRMADO,Coherencia del transductor o registro cuantico
+tasa_disipacion,\gamma_k,s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Tasa de salto en ecuacion maestra de Lindblad
+peso_regularizacion,\lambda_log,1,MODELO,simbolico,Penalizacion logaritmica adimensional >= 0
+numero_cubits,n_q,1,NO_CONFIRMADO,NO_CONFIRMADO,Numero de cubits utiles del backend
