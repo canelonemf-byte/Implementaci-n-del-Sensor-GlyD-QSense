@@ -34,7 +34,7 @@
       fecha: "2026-12-19"
     - id: "T03"
       tarea: "Definir variables simbólicas SI para extensiones de metamateriales y gemelo digital (Ejes A y D)"
-      estado: "pendiente"
+      estado: "completado"
       prioridad: "media"
       responsable: "Lázaro López Paz e Inteligencia Artificial"
       fecha: "2026-12-19"
