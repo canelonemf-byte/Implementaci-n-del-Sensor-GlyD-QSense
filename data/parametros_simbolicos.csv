@@ -1,4 +1,4 @@
-﻿variable,simbolo_latex,unidad_si_o_adim,estado_evidencia,valor_o_rango_simbolico,notas
+variable,simbolo_latex,unidad_si_o_adim,estado_evidencia,valor_o_rango_simbolico,notas
 concentracion_especie,c_i,mol*m^-3,MODELO,simbolico,Concentracion molar de especie quimica i
 difusividad,D_i,m^2*s^-1,MODELO,simbolico,Coeficiente de difusion efectiva
 constante_cinetica,k_r,s^-1,NO_CONFIRMADO,NO_CONFIRMADO,Depende de orden de reaccion y temperatura local
