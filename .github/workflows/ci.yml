@@ -4,6 +4,9 @@ on:
     branches: [main, master]
   pull_request:
   workflow_dispatch:
+permissions:
+  contents: read
+
 jobs:
   py_compile:
     runs-on: ubuntu-latest
